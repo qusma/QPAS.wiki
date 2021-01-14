@@ -1,0 +1,4 @@
+= FX Transactions =
+FOREX transactions are transactions between currencies that happen when you trade instruments denominated in a foreign currency, receive dividends in a foreign currency, etc.
+
+<u>'''IMPORTANT'''</u>: the vast majority of FX transactions '''SHOULD NOT''' be manually assigned to trades. Any currency transactions arising from orders and cash transactions in a foreign currency are automatically tracked. The only FX transactions you may want to assign to trades are ones that are unrelated to orders or cash transactions, for example currency conversions.
