@@ -1,0 +1,41 @@
+== Installation ==
+
+== Setting Up Flex Queries ==
+* Log into Interactive Brokers Account Management.
+* Go to Reports -> Activity -> Flex Queries.
+* Create a new Flex Query, and include all the data fields shown below:
+
+==== General Configuration ====
+
+
+==== Included Fields ====
+* All fields under '''Account Information'''
+* All fields under '''Net Asset Value (NAV) in Base'''
+* All fields under '''Mark-to-Market Performance Summary in Base'''
+* All fields under '''Realized and Unrealized Performance Summary in Base'''
+* All fields under '''Cash Report'''
+* All fields under '''Statement of Funds'''
+* All fields under '''Open Positions'''
+:*<u>'''Select both "Summary" and "Lot" under Level of Detail'''</u>
+* All fields under '''Forex Positions'''
+* All fields under '''Trades'''
+:*<u>'''Select both "Executions" and "Orders" under Level of Detail'''</u>
+* All fields under '''Forex Transactions'''
+* All fields under '''Prior Period Positions'''
+* All fields under '''Cash Transactions'''
+* All fields under '''CFD Charges'''
+* All fields under '''Change in Dividend Accruals'''
+* All fields under '''Open Dividend Accruals'''
+* All fields under '''Contract Information'''
+
+== Importing Flex Statements ==
+The '''first time''' you will probably want to download your entire history. Do that by setting the From and To dates to the earliest/latest values respectively. Importing a long statement file can take a few minutes. After that it's recommended to set the Flex Query Date Configuration to "Last Business Day" and import the new data daily.
+
+There are two ways to import the Flex Queries:
+# Download the .xml file from the Interactive Brokers website and then use Tools -> "Load flex from file" in QPAS to open it.
+# Set up a Flex Web Service token and then simply go to Tools -> "Load flex from web" in QPAS.
+:*To create a token, go to Interactive Brokers Account Management: Reports -> Settings -> Flex Web Service, and generate a new token.
+:*Then enter the token and Flex Query ID in the [[Settings]] window by going to Tools -> Settings in QPAS.
+
+== What's Next ==
+After you get the data into QPAS, take a look at the [[Data Overview]] page. You'll want to start out by defining your strategies and tags. Afterwards, create your trades and assign orders and cash transactions to them. You're now ready to start analyzing.
