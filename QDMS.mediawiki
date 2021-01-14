@@ -1,0 +1,3 @@
+= QUSMA Data Management System =
+
+QDMS is an open source system for acquiring, managing, and distributing financial data. You can download it and find the source on [https://github.com/qusma/qdms github].
