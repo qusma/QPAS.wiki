@@ -1,0 +1,6 @@
+= Benchmarks =
+On the benchmarks page you can create and edit benchmarks. To use benchmarks you must connect QPAS to [[QDMS]], because external data is necessary to construct them. Benchmarks consist of static portfolios: a set of QDMS instruments assigned a fixed weighting.
+
+If you want more complex benchmarks, you can create a new instrument in QDMS, fill it with your data, and then assign it to a new benchmark in QPAS.
+
+[[images/benchmark_diversified.png]]
