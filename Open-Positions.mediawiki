@@ -1,0 +1,7 @@
+= Open Positions =
+
+This page displays information about your currently open instrument and FOREX positions. The chart on the right shows unrealized profit/loss by instrument.
+
+
+
+[[images/open_positions.png]]
