@@ -1,0 +1,27 @@
+= Execution Report =
+To generate an execution report, go to the Orders page, select the orders you want to analyze, and choose "Generate Execution Report" from the right-click menu.
+
+[[Orders#Executions|Executions]] are benchmarked against a benchmark time, and a benchmark price.
+
+[[images/execution_report.png]]
+
+For the price there are 3 options:
+* Closing price
+* Opening price (requires [[QDMS]])
+* Per-order reference price (you can set this value for each order in the Orders page)
+
+For the time there are also 3 options:
+* Use the instrument sessions from QDMS
+* Use a fixed time
+* Per-order reference time (you can set this value for each order in the Orders page)
+
+The result will be a set of charts like the one on the right. All the values are per share, i.e. an average commission of $0.005 means half a cent per share. Figures are provided both for simple averages and weighted averages. '''For the weighted average, weights are determined by the value of the execution''', so that larger orders have greater weights. For example:
+
+* Execution 1 for $1,000 had 10 cents slippage per share.
+* Execution 2 for $10,000 had 0 cents slippage per share.
+
+The simple average in this case will be 5 cents, but the weighted average will be 0.9 cents.
+
+Negative slippage denotes price improvement relative to the reference price.
+
+The main chart shows slippage plotted against the time difference (in seconds) between the benchmark time and the execution. The size of the points denotes relative size, with larger orders having larger points. The bottom and right charts split up the orders by order type and venue, respectively.
