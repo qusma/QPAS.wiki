@@ -1,0 +1,4 @@
+= Strategies =
+A strategy is a group of trades with a common theme. Each trade can only belong to a single strategy. Strategies can be used to filter or group trades, and reports contain statistics for the performance of each individual strategy.
+
+To add a new strategy, navigate to the strategies page, click the empty row at the end and type in the strategy name. To generate a report for a specific strategy, select it in the grid, and click "Report For Selected Strategy" in the right-click menu.
