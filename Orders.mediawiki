@@ -1,0 +1,19 @@
+= Orders =
+Orders are transactions of instruments, and each order contains one or more executions (depending on how the order was filled).
+
+[[images/orders_page.png]]
+
+Most fields here are self-explanatory, some notes on the rest:
+
+* '''Net cash''' is calculated by subtracting the commissions and taxes from trade money.
+* '''MTM PnL''' is the difference between the price of the position when it was opened, and the closing price, times the quantity.
+* '''Real''' shows if the order actually happened or not. Virtual orders can be used to split a single transaction into two or more so they can be assigned to different trades. Virtual orders will have the "Real" box unchecked.
+* See [https://institutions.interactivebrokers.com/en/software/reportguide/reportguide/codes.htm here] for an explanation of the '''note''' codes.
+* '''Reference price and reference time''' fields are used to provide a custom per-order benchmark for execution analysis if you don't want to benchmark against the opening or closing prices.
+
+You can use the % character as a wildcard in the filter.
+
+=== Executions ===
+Orders are made up of one or more executions: one order may be executed partially at multiple venues, in multiple blocks, etc. Executions are used to construct the [[Execution Report]]. The example below shows an order executed at 4 different venues, two of which gave some very slight price improvement.
+
+[[images/executions.png]]
