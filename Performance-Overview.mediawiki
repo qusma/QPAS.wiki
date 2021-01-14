@@ -1,0 +1,4 @@
+= Performance Overview =
+The performance overview page gives you a quick look at how your account has been doing. The charts show the total value of your account and its value change in percentage terms (net of deposits and withdrawals). To the right there are various performance statistics generated for the last 30 calendar days, the year to date, and since inception. For a detailed explanation on these statistics, see [[Performance_Report#Portfolio_Stats | here]].
+
+[[images/performance_overview.png]]
