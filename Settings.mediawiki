@@ -1,0 +1,31 @@
+= Settings =
+
+=== General Settings ===
+'''Assume Interest Rate:''' this is the risk free rate used to calculate ratios such as the Sharpe ratio.
+
+'''Save Downloaded Statements To:''' if this option is set, any flex statements you download will be saved in this location.
+
+'''Flex token & Flex ID:''' required fields for statement downloads to work. See [[Getting Started]] for instructions on how to obtain these.
+
+'''Options Capital Usage Multiplier:''' Capital usage for option positions is calculated as a % of their notional value. It's crude, but the alternatives are not much better. 0.1 means options positions will use 10% of their notional value.
+
+'''Use QDMS:''' If checked, external data from QDMS will be used. Required for some features to work (benchmarking, parts of execution analysis, charting).
+
+'''Log File Location:''' Logs are saved here.
+
+'''Always use all accounts for total capital:''' If this is checked, the "total capital" used for reports will be the sum of all accounts. If unchecked, only the accounts whose orders/cash transactions are included in the report will be used to calculate total capital.
+
+'''Clear Data:''' Deletes the database and lets you start over with a clean slate.
+
+
+=== QDMS Settings ===
+'''Allow external data download:''' if unchecked, requests will be only for locally stored data and will not go to external data sources.
+
+'''Default data source by instrument type:''' here you can set which data source is to be used for each instrument type, by default. You can still set instrument bindings on an instrument-by-instrument basis on the [[Instruments]] page.
+
+
+=== Database Settings ===
+Database type and authentication settings.
+
+
+__NOTOC__
