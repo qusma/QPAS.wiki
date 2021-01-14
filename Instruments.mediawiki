@@ -1,0 +1,14 @@
+= Instruments =
+The IB statements include instrument descriptions for all instruments traded, this page displays that information.
+
+If you are connected to an external data source, you can get a candlestick chart with your entries and exits marked on it. Entries and exits are connected (in a FIFO manner) by lines, whose color denotes profit or loss. Using the combo box above the chart you can filter the trades by the strategy they belong to. Optionally you can display the price and quantity for each order on the chart as well.
+
+[[images/example_chart.png]]
+
+=== QDMS Instrument ===
+Some features (such as benchmarking, charting, and execution analysis) require more data than what is included in IB's flex reports. In that case (and if you have enabled QDMS from the [[Settings]]) QPAS will try to get data from [[QDMS]]. This field allows you to control which QDMS instrument the data will be requested for. You must be connected to QDMS to change this setting.
+
+Most of the time you can leave this on "Auto" and things will work well, but there are specific cases in which you might want to set the instrument manually. For example if you trade CFDs, IB does not provide historical data for them: you'll have to manually set the instrument to the CFD's reference stock or index.
+
+
+[[images/setting_cfd_instrument.png]]
