@@ -1,0 +1,6 @@
+= Tags =
+You can attach any number of tags to a [[Trades | trade]]. Tags can then be used to filter or group trades for analysis.
+
+To add a new tag, navigate to the tags page, click the empty row at the end and type in the tag name.
+
+You can produce a report based on trades with a particular tag by selecting the tags you want, right clicking, and selecting "Report For Selected Tag(s)".
