@@ -1,0 +1,4 @@
+= Importing Backtest Data =
+To import backtest data you need to save the data as a csv file with the equity curve produced by your backtest. The first column must contain the date, and the second column the equity curve.
+
+Enter the correct deliminator and date format and hit import.
