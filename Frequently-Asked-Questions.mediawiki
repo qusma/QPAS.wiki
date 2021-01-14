@@ -1,0 +1,16 @@
+= Frequently Asked Questions =
+'''Q: Can I use my own data source instead of QDMS?'''
+
+A: Yes, you simply need to implement IExternalDataSource and hook it up to the Datasourcer. Alternatively, you could use QDMS and write a data adapter for that: you will need to implement the [https://github.com/qusma/qdms/blob/9449f351acfe184851eadfb4e3bbe0979101fcc5/QDMS/Interfaces/IHistoricalDataSource.cs IHistoricalDataSource] interface.
+
+'''Q: Can I use QPAS with brokers other than IB?'''
+
+A: Right now, no. But if you can write a parser for your broker's statements, then yes. I'm not sure what kind of data other brokers provide, but I imagine this is possible for most of them. QPAS uses a plugin system to make it easy to write and use alternative statement parsers. See [[Implementing a Statement Parser]] for more details.
+
+'''Q: Does QPAS work with multiple accounts?'''
+
+A: No. If you really need this feature, it should be relatively easy to implement.
+
+'''Q: Does QPAS work with account base currencies other than USD?'''
+
+A: No.
