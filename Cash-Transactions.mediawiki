@@ -1,0 +1,4 @@
+= Cash Transactions =
+Cash transactions are transactions like account deposits/withdrawals, taxes, dividends, interest charges, data feed charges, etc.
+
+Cash transactions can be assigned to trades just like [[Orders|orders]].
