@@ -1,0 +1,45 @@
+= Trades =
+
+A trade is a grouping of any number of [[Orders|orders]], [[Cash Transactions|cash transactions]] and [[FX Transactions|FX transactions]]. How you group your orders into trades is entirely up to you. Each trade belongs to a [[Strategies|strategy]]. You can add as many [[Tags|tags]] as you like to each trade.
+
+[[images/trades_window.png]]
+
+A brief explanation of how the trade statistics are calculated:
+
+The opening date is the earliest order or cash transaction assigned to the trade. The closing date is the latest order or cash transaction. To close a trade it must have zero open positions.
+
+For intraday trades, capital usage is calculated as the opening price (in USD) times the instrument's multiplier. For trades that last longer, capital usage for each day is calculated based on the previous day's closing price, plus any intraday capital usage. Positions entered near the close do not count for that day. The trade's total capital usage is the average daily capital used. Gross capital is the sum of capital used for long and short positions, while net capital is capital used for long positions minus that used for shorts.
+
+Unrealized profits/losses are calculated based on the latest closing price for any remaining open positions.
+
+'''Intraday Example:'''
+
+You buy 1 ES contract for 1900.00 at 12:00, then add another one for 1901.00 at 12:05, then exit the position for 1902.00 at 12:10.
+* Gross, net, and long capital usage is 50 * 1900 + 50 * 1901 = $190,050.
+* Realized dollar return is 50 * (1902 - 1900) + 50 * (1902 - 1901) = $150.
+* Realized percent return is $150 / $190,500 = 0.0789%.
+
+'''Multi-day Example:'''
+
+You buy 100 SPY for 190.00 on Monday, 26 May at the close. The capital used for this day is zero.
+On Tuesday you buy 200 SPY for 195.00 and sell 5 minutes later at 196.00. The closing price is 192.00. 
+:*Capital usage for the day is 100 * 190 + 200 * 195 = $58,000.
+:*Realized profits for the trade are 200 * (196 - 195) = $200.
+:*Unrealized profits are 100 * (192 - 190) = $200.
+On Wednesday you close your position at the close, at a price of 193.50.
+:*Capital usage for the day is 192 * 100 = $19,200.
+:*Realized profits are now $200 + 100 * (193.50 - 190) = $550.
+:*Total capital usage for the trade is ($58,000 + $19,200) / 2 = $38,600.
+
+'''Maximum Adverse/Favorable Excursion''' values are calculated on a daily return on allocated (gross) capital basis, using the closing prices only; they are the minimum and maximum cumulative returns values.
+
+These statistics are updated any time you make a change to a trade, and after you import a new statement. You can also force an update manually by clicking "Update Stats" in the right-click menu on the trades grid.
+
+==== The Trade Window ====
+By double clicking on a trade you will open the trade window, which features detailed information on the [[Orders|orders]], [[Cash Transactions|cash transactions]], and [[FX Transactions|FX transactions]] included in this trade. It also gives a quick overview on how the trade performed, with a cumulative profit/loss chart and MAE/MFE figures.
+
+The second tab in this window allows you to attach '''notes''' to the trade, including images. To insert an image simply paste it in the note area.
+
+[[images/trade_overview.png]]
+
+[[images/trade_notes.png]]
