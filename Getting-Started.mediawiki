@@ -6,7 +6,7 @@
 * Create a new Flex Query, and include all the data fields shown below:
 
 ==== General Configuration ====
-
+[[images/general_configuration.png]]
 
 ==== Included Fields ====
 * All fields under '''Account Information'''
