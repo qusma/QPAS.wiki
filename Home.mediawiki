@@ -1,7 +1,23 @@
+== QPAS Documentation Table of Contents ==
+
 * [[Getting Started]]
-
-* [[Table of Contents]]
-
+* [[Settings]]
 * [[Frequently Asked Questions]]
-
 * [[Changelog]]
+
+=== Data ===
+* [[Data Overview]]
+* [[Open Positions]]
+* [[Instruments]]
+* [[Strategies]]
+* [[Trades]]
+* [[Orders]]
+* [[Cash Transactions]]
+* [[FX Transactions]]
+* [[Tags]]
+* [[Benchmarks]]
+
+=== Analysis ===
+* [[Performance Overview]]
+* [[Performance Report]]
+* [[Execution Report]]
