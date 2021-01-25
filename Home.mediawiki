@@ -2,6 +2,7 @@
 
 * [[Getting Started]]
 * [[Settings]]
+* [[Scripting]]
 * [[Frequently Asked Questions]]
 * [[Changelog]]
 
