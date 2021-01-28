@@ -1,7 +1,9 @@
+Scripts are used to automatically create trades, add orders to them, and set tags/strategies. They are run automatically after a data import (order scripts first, then trade scripts), and can also be manually triggered.
+
 Two types of scripts are available:
 
 ==Order Scripts==
-Order scripts operate on orders, and allow you to assign orders to trades (and potentially create new trades).
+Order scripts operate on orders, and allow you to assign orders to trades (and potentially create new trades). Orders are passed in ordered by the trade date (oldest ones first).
 
 All your script logic should be placed in ProcessOrders().
 
