@@ -7,6 +7,10 @@ Order scripts operate on orders, and allow you to assign orders to trades (and p
 
 All your script logic should be placed in ProcessOrders().
 
+Note that any changes you make will only be applied _after_ the script runs, and so will not be accessible while running the script.
+
+The easiest way for automated traders to use order scripts is to put the relevant information in a parsable format in the OrderReference field when executing the order. That info will then be available in QPAS. However, note that this field is available on daily (single-day) activity flex queries only.
+
 An example:
 
 
