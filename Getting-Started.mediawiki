@@ -38,4 +38,4 @@ There are two ways to import the Flex Queries:
 :*Then enter the token and Flex Query ID in the [[Settings]] window by going to Tools -> Settings in QPAS.
 
 == What's Next ==
-After you get the data into QPAS, take a look at the [[Data Overview]] page. You'll want to start out by defining your strategies and tags. Afterwards, create your trades and assign orders and cash transactions to them. You're now ready to start analyzing.
+After you get the data into QPAS, take a look at the [[Data Overview]] page. You'll want to start out by defining your strategies and tags. Afterwards, create your trades and assign orders to them. If you have a large number of trades you may want to [[Scripting|write a script]] to automate trade, strategy, and tag assignment. You're now ready to start analyzing.
