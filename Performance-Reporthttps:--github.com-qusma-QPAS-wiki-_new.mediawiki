@@ -373,6 +373,21 @@ Value at Risk (VaR): the ''x''% value at risk is the threshold return value ''r'
 
 Expected Shortfall: while VaR is a threshold, the ''x''% ES is the average of returns below that threshold. See [http://en.wikipedia.org/wiki/Expected_shortfall wikipedia] for more.
 
+
+
+==Realized Volatility==
+Rolling 20- & 60-day annualized standard deviation of returns.
+
+[[images/realized_volatility.png]]
+
+
+
+==Risk Contribution by Strategy==
+Risk & return contributions broken down by strategy, for the full period and for a rolling 252-day window.
+
+[[images/rolling_risk_contribution.png]]
+
+
 == Monte Carlo ==
 
 [[images/monte_carlo.png]]
