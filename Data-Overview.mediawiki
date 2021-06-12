@@ -8,7 +8,7 @@ There are three basic types of transactions:
 * '''[[FX Transactions]]''' (transactions between two currencies)
 
 == Trades ==
-These data types are grouped into '''[[Trades | trades]]'''. A trade is a logical grouping of orders and transactions. For example: a pair trade would include both legs in the same trade, orders scaling in and out of a position would be grouped in the same trade, etc. Most of the statistics generated in the [[Performance Report | performance report]] are based on trades. Right now there is no way to automatically group orders into trades, it must be done manually.
+These data types are grouped into '''[[Trades | trades]]'''. A trade is a logical grouping of orders and transactions. For example: a pair trade would include both legs in the same trade, orders scaling in and out of a position would be grouped in the same trade, etc. Most of the statistics generated in the [[Performance Report | performance report]] are based on trades. Orders can be grouped into trades manually or automatically through [[Scripting]].
 
 Trades can have any number of '''[[Tags | tags]]''' attached to them. These are used to filter and group trades on any criteria you want. For example: the type of instrument, the length of the trade, whether it was connected to some special occasion such as an earnings announcement, your psychological state when entering, etc.
 
